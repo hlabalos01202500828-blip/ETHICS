@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethics & Moral Philosophy — Complete Reviewer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=DM+Mono:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --gold:#C8A96E;--sage:#5ECFBE;--lavender:#B0A0D0;--rose:#E07585;
+  --dark:#09080F;--panel:#111018;--panel2:#17151F;--border:#1E1C28;
+  --u1:#C8A96E;--u2:#E07585;--u3:#5ECFBE;--u4:#B0A0D0;
+  --text:#E8E4DC;--muted:#6B6B8A;--dim:#2A2835;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--dark);color:var(--text);font-family:'Inter',sans-serif;min-height:100vh;overflow-x:hidden;}
+button{cursor:pointer;border:none;outline:none;background:none;font-family:'Inter',sans-serif;}
+input,textarea{font-family:'Inter',sans-serif;}
+::-webkit-scrollbar{width:4px;}::-webkit-scrollbar-track{background:#0D0C14;}::-webkit-scrollbar-thumb{background:#252035;border-radius:2px;}
+.serif{font-family:'Cormorant Garamond',serif;}
+.mono{font-family:'DM Mono',monospace;}
+.fade{animation:fu .35s ease both;}
+@keyframes fu{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
+.hov{transition:transform .18s,opacity .2s;}
+.hov:hover{transform:translateY(-2px);opacity:.85;}
+
+/* ── SCREENS ── */
+.screen{display:none;max-width:860px;margin:0 auto;padding:48px 20px 120px;}
+.screen.active{display:block;}
+
+/* ── NAV BAR ── */
+#main-nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(9,8,15,0.92);backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;gap:4px;padding:10px 20px;flex-wrap:wrap;
+}
+.nav-pill{
+  padding:7px 16px;border-radius:100px;border:1px solid var(--border);
+  color:var(--muted);font-size:11px;letter-spacing:1px;transition:all .2s;
+}
+.nav-pill:hover{color:var(--text);border-color:#3A3850;}
+.nav-pill.active{background:var(--panel2);border-color:#3A3850;color:var(--text);}
+.nav-brand{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:3px;color:var(--gold);margin-right:auto;}
+
+/* ── HOME ── */
+.hero{text-align:center;padding:60px 0 52px;}
+.unit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px;}
+.unit-card{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:24px;cursor:default;}
+.unit-btns{display:flex;gap:8px;margin-top:20px;}
+.ub{flex:1;padding:9px 0;border-radius:10px;font-size:10px;letter-spacing:2px;border:1px solid transparent;transition:all .2s;}
+.action-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:4px;}
+.action-btn{padding:15px;border-radius:14px;font-size:10px;letter-spacing:2px;border:1px solid;transition:all .2s;text-align:center;}
+
+/* ── SECTION TABS ── */
+.sec-tabs{display:flex;gap:6px;margin-bottom:28px;flex-wrap:wrap;}
+.sec-tab{padding:8px 18px;border-radius:100px;border:1px solid var(--border);color:var(--muted);font-size:11px;letter-spacing:1px;transition:all .2s;}
+.sec-tab:hover{color:var(--text);}
+.sec-tab.active{border-color:#3A3850;color:var(--text);background:var(--panel2);}
+
+/* ── FLASHCARD ── */
+.fc-area{display:block;}
+.flip-wrap{perspective:1200px;cursor:pointer;height:320px;margin-bottom:24px;}
+.flip-inner{transition:transform .5s cubic-bezier(.4,0,.2,1);transform-style:preserve-3d;position:relative;width:100%;height:100%;}
+.flip-inner.flipped{transform:rotateY(180deg);}
+.flip-face{backface-visibility:hidden;-webkit-backface-visibility:hidden;position:absolute;inset:0;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:36px;text-align:center;border:1px solid var(--border);}
+.flip-back{transform:rotateY(180deg);}
+.pbar{height:2px;background:var(--dim);border-radius:1px;margin-bottom:8px;}
+.pfill{height:100%;border-radius:1px;transition:width .3s;}
+.card-ctrl{display:flex;gap:12px;justify-content:center;align-items:center;margin-top:8px;}
+.circle-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);color:#444;font-size:18px;background:var(--panel);display:flex;align-items:center;justify-content:center;transition:all .2s;}
+.circle-btn:hover{border-color:#3A3850;color:#888;}
+.got-btn{padding:10px 26px;border-radius:40px;font-size:10px;letter-spacing:2px;border:1px solid var(--border);transition:all .2s;}
+
+/* ── QUIZ ── */
+.q-box{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:28px;margin-bottom:20px;}
+.q-text{font-size:clamp(16px,3vw,22px);line-height:1.6;font-weight:500;color:#F0EDE6;margin-bottom:4px;}
+.opt-btn{
+  width:100%;padding:14px 18px;border-radius:12px;border:1px solid var(--border);
+  background:var(--panel2);color:var(--muted);font-size:13px;text-align:left;
+  line-height:1.55;transition:all .2s;margin-bottom:9px;cursor:pointer;display:block;
+}
+.opt-btn:hover:not(:disabled){border-color:#3A3850;color:var(--text);}
+.opt-btn.correct{border-color:#5ECFBE!important;background:#0A1E1A!important;color:#5ECFBE!important;}
+.opt-btn.wrong{border-color:#E07585!important;background:#1F0D12!important;color:#E07585!important;}
+.opt-btn.dimmed{opacity:.3;}
+.expl-box{background:#0D1522;border:1px solid #1A2535;border-radius:10px;padding:14px 18px;margin-top:12px;display:none;font-size:13px;line-height:1.7;color:#8090A8;}
+.expl-box.show{display:block;}
+
+/* ── RESULTS ── */
+.wrong-item{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:20px;margin-bottom:10px;border-left:3px solid var(--rose);}
+
+/* ── STUDY GUIDE ── */
+.sg-unit{background:var(--panel);border:1px solid var(--border);border-radius:16px;margin-bottom:14px;overflow:hidden;}
+.sg-head{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;cursor:pointer;}
+.sg-body{padding:0 24px 24px;display:none;border-top:1px solid var(--border);margin-top:0;}
+.sg-body.open{display:block;}
+.sg-chapter{margin-top:18px;}
+.sg-chapter-title{font-size:11px;letter-spacing:2px;color:var(--muted);margin-bottom:10px;}
+.sg-point{font-size:13px;line-height:1.7;color:#B0AEC8;padding:6px 0;border-bottom:1px solid var(--border);display:flex;gap:10px;}
+.sg-point:last-child{border-bottom:none;}
+
+/* ── CONCEPT TABLE ── */
+.c-table{width:100%;border-collapse:collapse;font-size:13px;}
+.c-table th{text-align:left;padding:10px 14px;font-size:10px;letter-spacing:2px;color:var(--muted);border-bottom:1px solid var(--border);}
+.c-table td{padding:12px 14px;border-bottom:1px solid var(--dim);line-height:1.6;vertical-align:top;}
+.c-table tr:last-child td{border-bottom:none;}
+.c-table tr:hover td{background:var(--panel2);}
+.term-cell{color:#E0DCF4;font-weight:500;white-space:nowrap;padding-right:20px;}
+
+/* ── CRITICAL THINKING ── */
+.ct-card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px;margin-bottom:14px;}
+.ct-q{font-size:15px;line-height:1.7;color:#E0DCF4;margin-bottom:16px;}
+.ct-hint{font-size:12px;line-height:1.7;color:var(--muted);padding:12px 16px;background:var(--panel2);border-radius:10px;display:none;}
+.ct-hint.open{display:block;}
+.ct-toggle{font-size:10px;letter-spacing:2px;color:var(--muted);padding:6px 14px;border:1px solid var(--border);border-radius:100px;transition:all .2s;margin-top:12px;}
+.ct-toggle:hover{color:var(--text);}
+
+/* ── TAGS ── */
+.badge{display:inline-block;padding:2px 10px;border-radius:20px;font-size:9px;letter-spacing:3px;text-transform:uppercase;}
+.diff-e{background:rgba(94,207,190,.12);color:#5ECFBE;border:1px solid rgba(94,207,190,.3);}
+.diff-m{background:rgba(232,200,106,.1);color:#E8C86A;border:1px solid rgba(232,200,106,.3);}
+.diff-h{background:rgba(224,117,133,.12);color:#E07585;border:1px solid rgba(224,117,133,.3);}
+.nav-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;}
+
+/* ── COMPARISON TABLE ── */
+.comp-table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px;}
+.comp-table th{text-align:left;padding:10px 14px;font-size:9px;letter-spacing:2px;color:var(--muted);border-bottom:1px solid var(--border);}
+.comp-table td{padding:10px 14px;border-bottom:1px solid var(--dim);line-height:1.5;vertical-align:top;}
+.comp-table tr:last-child td{border-bottom:none;}
+
+/* ── MISC ── */
+.sec-divider{height:1px;background:var(--border);margin:36px 0;}
+.card-sm{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:20px;}
+.fc-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+@media(max-width:600px){.fc-grid-2{grid-template-columns:1fr;}.action-row{grid-template-columns:1fr 1fr;}.action-row .action-btn:last-child{grid-column:1/-1;}}
+.score-ring{display:flex;justify-content:center;margin:24px 0;}
+.tag{font-size:9px;letter-spacing:3px;text-transform:uppercase;}
+.next-btn{padding:12px 40px;border-radius:40px;font-size:10px;letter-spacing:3px;border:1px solid;transition:all .2s;}
+.next-wrap{text-align:center;margin-top:20px;display:none;}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════ NAV ══════════════════ -->
+<nav id="main-nav">
+  <span class="nav-brand mono">ETHICS</span>
+  <button class="nav-pill active" onclick="showScreen('home')">Home</button>
+  <button class="nav-pill" onclick="showScreen('concepts')">Concepts</button>
+  <button class="nav-pill" onclick="showScreen('flashcards')">Flashcards</button>
+  <button class="nav-pill" onclick="showScreen('quiz')">Quiz</button>
+  <button class="nav-pill" onclick="showScreen('critical')">Critical</button>
+  <button class="nav-pill" onclick="showScreen('study')">Study Guide</button>
+</nav>
+
+<!-- ══════════════════ HOME ══════════════════ -->
+<div id="s-home" class="screen active fade">
+  <div class="hero">
+    <div class="tag mono" style="color:#444;margin-bottom:14px;">COMPLETE REVIEWER · UNITS 1–4</div>
+    <h1 class="serif" style="font-size:clamp(44px,8vw,88px);font-weight:700;line-height:.95;margin-bottom:14px;color:#F0EDE6;">
+      Ethics &<br><em style="color:var(--gold);">Moral Philosophy</em>
+    </h1>
+    <p class="mono" style="color:#444;font-size:11px;letter-spacing:2px;">135+ FLASHCARDS · 100+ QUIZ QUESTIONS · 4 UNITS</p>
+  </div>
+
+  <div class="unit-grid" id="unit-grid"></div>
+
+  <div class="action-row">
+    <button class="action-btn hov" onclick="startFC('all')" style="border-color:#2A2835;color:#666;background:var(--panel);">
+      ALL FLASHCARDS
+    </button>
+    <button class="action-btn hov" onclick="startQZ('all','standard')" style="border-color:var(--gold)44;color:var(--gold);background:#1A1710;">
+      ALL UNITS QUIZ
+    </button>
+    <button class="action-btn hov" onclick="startQZ('all','hard')" style="border-color:var(--rose)44;color:var(--rose);background:#1F0D12;">
+      HARD MODE ⚡
+    </button>
+  </div>
+</div>
+
+<!-- ══════════════════ CONCEPTS ══════════════════ -->
+<div id="s-concepts" class="screen fade">
+  <div class="nav-row">
+    <h2 class="serif" style="font-size:28px;font-weight:700;color:#F0EDE6;">Key Concepts</h2>
+    <div class="sec-tabs" id="concept-tabs"></div>
+  </div>
+  <div id="concept-body"></div>
+</div>
+
+<!-- ══════════════════ FLASHCARDS ══════════════════ -->
+<div id="s-flashcards" class="screen fade">
+  <div class="nav-row">
+    <button class="hov mono" onclick="showScreen('home')" style="color:#444;font-size:10px;letter-spacing:3px;">← HOME</button>
+    <div id="fc-label" class="mono" style="font-size:10px;letter-spacing:3px;"></div>
+    <div id="fc-count" class="mono" style="font-size:10px;color:#333;"></div>
+  </div>
+  <div class="pbar"><div class="pfill" id="fc-pbar"></div></div>
+  <div class="mono" style="font-size:9px;color:#333;letter-spacing:2px;margin-bottom:28px;text-align:right;" id="fc-known"></div>
+  <div class="flip-wrap" id="flip-wrap" onclick="flipCard()">
+    <div class="flip-inner" id="flip-inner">
+      <div class="flip-face" id="fc-front" style="background:var(--panel);">
+        <div class="mono" style="font-size:9px;letter-spacing:4px;margin-bottom:20px;" id="fc-front-label">TERM</div>
+        <div class="serif" id="fc-term" style="font-size:clamp(20px,4vw,34px);font-weight:700;line-height:1.25;color:#F0EDE6;"></div>
+        <div id="fc-chapter" class="mono" style="position:absolute;top:18px;right:18px;font-size:9px;color:#333;letter-spacing:2px;"></div>
+        <div class="mono" style="position:absolute;bottom:16px;font-size:9px;color:#2A2820;letter-spacing:3px;">TAP TO FLIP</div>
+      </div>
+      <div class="flip-face flip-back" id="fc-back" style="background:var(--panel);">
+        <div class="mono" style="font-size:9px;letter-spacing:4px;margin-bottom:18px;" id="fc-back-label">DEFINITION</div>
+        <div id="fc-def" style="font-size:14px;line-height:1.8;color:#B8B4AC;font-weight:300;max-height:220px;overflow-y:auto;text-align:center;"></div>
+      </div>
+    </div>
+  </div>
+  <div class="card-ctrl">
+    <button class="circle-btn" onclick="moveCard(-1)">←</button>
+    <button class="got-btn hov" onclick="markKnown()" id="got-btn">GOT IT ✓</button>
+    <button class="circle-btn" onclick="moveCard(1)">→</button>
+  </div>
+  <div class="mono" style="text-align:center;margin-top:24px;font-size:9px;color:#444;letter-spacing:2px;">
+    <button onclick="shuffleFC()" style="color:#444;letter-spacing:2px;font-size:9px;border:1px solid #1E1C28;padding:6px 14px;border-radius:20px;">⇌ SHUFFLE</button>
+  </div>
+</div>
+
+<!-- ══════════════════ QUIZ ══════════════════ -->
+<div id="s-quiz" class="screen fade">
+  <div class="nav-row">
+    <button class="hov mono" onclick="showScreen('home')" style="color:#444;font-size:10px;letter-spacing:3px;">← HOME</button>
+    <div id="qz-label" class="mono" style="font-size:10px;letter-spacing:3px;"></div>
+    <div id="qz-score-top" class="mono" style="font-size:10px;color:var(--sage);letter-spacing:2px;">SCORE 0</div>
+  </div>
+  <div class="pbar"><div class="pfill" id="qz-pbar"></div></div>
+  <div class="mono" style="font-size:9px;color:#333;letter-spacing:3px;margin:10px 0 20px;" id="qz-count"></div>
+  <div class="q-box" id="qz-q-box">
+    <div id="qz-diff" style="margin-bottom:12px;"></div>
+    <div class="q-text" id="qz-q"></div>
+  </div>
+  <div id="qz-opts"></div>
+  <div class="next-wrap" id="next-wrap">
+    <button class="next-btn hov mono" onclick="nextQ()" id="qz-next-btn">NEXT →</button>
+  </div>
+</div>
+
+<!-- ══════════════════ RESULTS ══════════════════ -->
+<div id="s-results" class="screen fade" style="text-align:center;">
+  <button class="hov mono" onclick="showScreen('home')" style="color:#444;font-size:10px;letter-spacing:3px;margin-bottom:40px;display:block;">← HOME</button>
+  <div class="mono tag" style="color:#444;margin-bottom:12px;">RESULTS</div>
+  <div class="serif" id="res-pct" style="font-size:88px;font-weight:700;line-height:1;"></div>
+  <div id="res-sub" class="mono" style="font-size:13px;color:#555;margin:10px 0 40px;letter-spacing:2px;"></div>
+  <div id="res-wrong" style="text-align:left;"></div>
+  <button class="hov mono" onclick="showScreen('home')" style="margin-top:32px;padding:14px 36px;border-radius:40px;border:1px solid var(--gold)44;color:var(--gold);font-size:10px;letter-spacing:2px;background:#1A1710;">
+    BACK TO HOME
+  </button>
+</div>
+
+<!-- ══════════════════ CRITICAL THINKING ══════════════════ -->
+<div id="s-critical" class="screen fade">
+  <div style="margin-bottom:32px;">
+    <h2 class="serif" style="font-size:28px;font-weight:700;color:#F0EDE6;margin-bottom:6px;">Critical Thinking</h2>
+    <p style="color:var(--muted);font-size:13px;">Deep questions that go beyond memorization — reflect, analyze, and form your own view.</p>
+  </div>
+  <div class="sec-tabs" id="ct-tabs">
+    <button class="sec-tab active" onclick="filterCT('all',this)">All Units</button>
+    <button class="sec-tab" onclick="filterCT(1,this)">Unit 1</button>
+    <button class="sec-tab" onclick="filterCT(2,this)">Unit 2</button>
+    <button class="sec-tab" onclick="filterCT(3,this)">Unit 3</button>
+    <button class="sec-tab" onclick="filterCT(4,this)">Unit 4</button>
+  </div>
+  <div id="ct-body"></div>
+</div>
+
+<!-- ══════════════════ STUDY GUIDE ══════════════════ -->
+<div id="s-study" class="screen fade">
+  <div style="margin-bottom:32px;">
+    <h2 class="serif" style="font-size:28px;font-weight:700;color:#F0EDE6;margin-bottom:6px;">Study Guide</h2>
+    <p style="color:var(--muted);font-size:13px;">Structured summaries by unit and chapter — use as your pre-exam outline.</p>
+  </div>
+
+  <!-- Comparison Tables -->
+  <div class="card-sm" style="margin-bottom:14px;">
+    <div class="mono" style="font-size:10px;letter-spacing:3px;color:var(--gold);margin-bottom:16px;">BENTHAM vs MILL</div>
+    <table class="comp-table">
+      <thead><tr><th>Feature</th><th>Bentham (Act Util.)</th><th>Mill (Rule Util.)</th></tr></thead>
+      <tbody>
+        <tr><td>Pleasure</td><td>Quantitative — all pleasures equal</td><td>Qualitative — higher pleasures superior</td></tr>
+        <tr><td>Key Idea</td><td>"Pushpin = Poetry" if equal pleasure</td><td>"Better Socrates dissatisfied than fool satisfied"</td></tr>
+        <tr><td>Method</td><td>Hedonic Calculus (7 factors)</td><td>Competent judge — experienced in both types</td></tr>
+        <tr><td>Weakness</td><td>Can justify harming minority for majority</td><td>Difficult to objectively compare pleasures</td></tr>
+        <tr><td>Type</td><td>Act utilitarianism</td><td>Rule utilitarianism</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card-sm" style="margin-bottom:14px;">
+    <div class="mono" style="font-size:10px;letter-spacing:3px;color:var(--lavender);margin-bottom:16px;">RIGHTS vs WELFARE: KEY CONFLICTS</div>
+    <table class="comp-table">
+      <thead><tr><th>Scenario</th><th>Rights Ethics</th><th>Utilitarian Ethics</th></tr></thead>
+      <tbody>
+        <tr><td>Punish innocent to stop riots</td><td>NEVER — violates rights</td><td>Possibly justified if benefit is high</td></tr>
+        <tr><td>Mass surveillance for safety</td><td>Violates privacy rights</td><td>Acceptable if reduces overall harm</td></tr>
+        <tr><td>Force organ donation to save five</td><td>Violates bodily rights</td><td>Possibly justified (5 lives &gt; 1)</td></tr>
+        <tr><td>Vaccine mandates</td><td>Bodily liberty concern</td><td>Justified by harm to others</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card-sm" style="margin-bottom:28px;">
+    <div class="mono" style="font-size:10px;letter-spacing:3px;color:var(--sage);margin-bottom:16px;">LIBERTY THINKERS AT A GLANCE</div>
+    <table class="comp-table">
+      <thead><tr><th>Thinker</th><th>Key Concept</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td style="color:#E0DCF4;font-weight:500;">Locke</td><td>Freedom from arbitrary power; natural rights (life, liberty, property)</td><td>Two Treatises, 1689</td></tr>
+        <tr><td style="color:#E0DCF4;font-weight:500;">Mill</td><td>Harm Principle — only restrict liberty to prevent harm to others</td><td>On Liberty, 1859</td></tr>
+        <tr><td style="color:#E0DCF4;font-weight:500;">Berlin</td><td>Negative liberty (freedom FROM) vs Positive liberty (freedom TO)</td><td>Two Concepts, 1958</td></tr>
+        <tr><td style="color:#E0DCF4;font-weight:500;">Rousseau</td><td>True liberty = obeying laws you give yourself (general will)</td><td>Social Contract, 1762</td></tr>
+        <tr><td style="color:#E0DCF4;font-weight:500;">Kant</td><td>Rational autonomy — acting by moral law you give yourself through reason</td><td>Groundwork, 1785</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div id="sg-body"></div>
+</div>
+
+<script>
+// ══════════════════════════════════════════════════════════
+// ═════════════════════  DATA  ═════════════════════════════
+// ══════════════════════════════════════════════════════════
+
+const UNITS = [
+  {
+    id:"u1", label:"UNIT 1", color:"#C8A96E",
+    title:"Intro to Ethics & Moral Reasoning", subtitle:"Chapters 1–3",
+    chapters:[
+      { name:"Ch.1 — Ethics, Morality & Self-Interest", cards:[
+        {term:"Ethics",def:"The philosophical study of right and wrong. From the Greek 'ethos' meaning character or custom."},
+        {term:"Morality",def:"Personal and social rules of conduct that guide behavior toward the good life."},
+        {term:"Ethos (Greek)",def:"Means 'character' or 'custom' — the etymological root of the word 'ethics'."},
+        {term:"Ethikos (Greek)",def:"Means 'customary or habitual character' — a related Greek root used in early ethics."},
+        {term:"Mos / Mores (Latin)",def:"Latin equivalent coined by Cicero meaning 'one's disposition.' Root of the word 'morality'."},
+        {term:"Cicero",def:"Roman statesman who coined the Latin equivalent of 'ethikos' as 'mos' (one's disposition)."},
+        {term:"Eudaimonia",def:"Aristotle's concept of 'flourishing' — the highest goal of human life, achieved through virtue and habit."},
+        {term:"Aristotle",def:"Greek philosopher who argued that virtue and habit lead to eudaimonia (flourishing)."},
+        {term:"Why Study Ethics?",def:"To guide decision-making, fulfill professional duties, think critically about moral issues, and encourage responsibility and harmony."},
+        {term:"Ethics & Civilized Society",def:"Humans need shared rules to live together. Rules maintain order, safety, and promote human good — the basis of civilized life."},
+        {term:"C.S. Lewis's Boat Analogy",def:"Morality covers three things: (1) Fairness between individuals, (2) Inner virtue of the individual, (3) The general purpose or direction of human life."},
+        {term:"Philosophical Ethics",def:"Systematic inquiry into moral principles using reason rather than tradition, scripture, or authority alone."},
+      ]},
+      { name:"Ch.2 — Moral & Non-Moral Standards", cards:[
+        {term:"Moral Standards",def:"Universal principles of right and wrong that override other rules. Apply to everyone regardless of culture."},
+        {term:"Non-Moral Standards",def:"Context-dependent rules based on culture, authority, or institution. Include etiquette, policy, law, and religious commandments."},
+        {term:"Key Distinction",def:"Moral standards transcend culture and override other rules. Non-moral standards vary by context."},
+        {term:"Etiquette",def:"Social rules of politeness that vary widely across cultures. Reflect upbringing and social environment."},
+        {term:"Policy",def:"Organizational procedures set by institutions to maintain order and efficiency."},
+        {term:"Law",def:"State-enforced rules with legal consequences. Promote social order and justice, but can sometimes be unjust."},
+        {term:"Commandments",def:"Religious moral rules based on divine authority. Carry spiritual consequences. Often overlap with moral principles."},
+        {term:"When Law ≠ Morality",def:"Laws can be unjust (e.g., apartheid, slavery laws). Moral standards sometimes require us to disobey unjust laws."},
+      ]},
+      { name:"Ch.3 — Moral Experiences & Dilemmas", cards:[
+        {term:"Moral Experience",def:"Everyday situations where our actions have consequences for others and ourselves, calling our values into question."},
+        {term:"Moral Dilemma",def:"A situation with two or more morally justifiable options, but only one can ultimately be chosen."},
+        {term:"Personal Moral Dilemma",def:"A moral conflict centered on an individual — with themselves or with another person or group."},
+        {term:"Organizational Moral Dilemma",def:"A moral conflict when an organization must make difficult decisions with direct implications on its members."},
+        {term:"Structural Moral Dilemma",def:"A moral conflict when leaders in high positions must make decisions with systemic or societal implications."},
+        {term:"Moral vs. Non-Moral Problem",def:"Not every problem is a moral one. A moral problem involves obligations, rights, or significant harm to others."},
+      ]},
+    ],
+    questions:[
+      {q:"What does the Greek word 'ethos' mean?",correct:"Character or custom",opts:["Character or custom","Happiness and pleasure","Law and order","Reason and logic"],diff:"e",exp:"Ethos is the Greek root of 'ethics,' meaning character or habitual behavior."},
+      {q:"Who coined the Latin equivalent of 'ethikos' and what was it?",correct:"Cicero; 'mos'",opts:["Cicero; 'mos'","Aristotle; 'logos'","Plato; 'ethos'","Socrates; 'virtue'"],diff:"m",exp:"Cicero coined 'mos' (disposition/custom) as the Latin equivalent, giving us the word 'morality.'"},
+      {q:"What is Aristotle's concept of eudaimonia?",correct:"Flourishing — the highest human goal, achieved through virtue",opts:["Flourishing — the highest human goal, achieved through virtue","Obeying the laws of the state","Maximizing pleasure and minimizing pain","Following religious commandments"],diff:"m",exp:"Eudaimonia = human flourishing — the ultimate purpose of ethical life for Aristotle."},
+      {q:"What is the KEY difference between moral and non-moral standards?",correct:"Moral standards are universal; non-moral are context-dependent",opts:["Moral standards are written into law; non-moral are not","Moral standards are universal; non-moral are context-dependent","Non-moral standards are more important","They are the same thing"],diff:"m",exp:"Moral standards override all others and apply universally; non-moral standards depend on context."},
+      {q:"What type of standard is 'table etiquette'?",correct:"Non-moral standard",opts:["Moral standard","Non-moral standard","Legal standard","Universal standard"],diff:"e",exp:"Etiquette is a social, context-dependent rule — not a universal moral principle."},
+      {q:"What is a moral dilemma?",correct:"A situation with two+ moral choices, only one of which can be chosen",opts:["A situation where the right choice is obvious","A situation with two+ moral choices, only one of which can be chosen","A conflict between personal and organizational values","A situation where no moral choice exists"],diff:"e",exp:"Moral dilemmas require choosing between competing morally valid options."},
+      {q:"A government leader decides between economic growth vs environment, affecting all citizens. What level of dilemma?",correct:"Structural",opts:["Personal","Organizational","Structural","Cultural"],diff:"m",exp:"Structural dilemmas involve leaders whose decisions have systemic, society-wide implications."},
+      {q:"Why did humans develop shared rules, according to Ethics?",correct:"To live together in harmony and maintain civilized society",opts:["To punish wrongdoers","To live together in harmony and maintain civilized society","To limit individual freedom","To enforce religious beliefs"],diff:"e",exp:"Ethics grounds social rules in the need for people to coexist, cooperate, and flourish together."},
+      {q:"C.S. Lewis's boat analogy illustrates that morality covers:",correct:"Individual virtue, fairness between people, and ultimate human purpose",opts:["Only personal piety","Only legal rules","Individual virtue, fairness between people, and ultimate human purpose","Only professional ethics"],diff:"h",exp:"Lewis: morality addresses inner virtue, harmony between individuals, and the direction/purpose of human life."},
+      {q:"Which best describes the relationship between ethics and morality?",correct:"Ethics is the philosophical study; morality refers to personal/social conduct standards",opts:["They are unrelated","Ethics is personal practice; morality is theory","Ethics is the philosophical study; morality refers to personal/social conduct standards","Ethics applies only professionally"],diff:"m",exp:"Ethics = philosophical inquiry; morality = actual personal and social rules of conduct."},
+    ]
+  },
+  {
+    id:"u2", label:"UNIT 2", color:"#E07585",
+    title:"Dignity, Freedom & Responsibility", subtitle:"Chapters 1–3",
+    chapters:[
+      { name:"Ch.1 — Human Dignity", cards:[
+        {term:"Human Dignity",def:"The inherent, inalienable worth of every human person — the foundation from which rights, freedom, and justice derive."},
+        {term:"Intrinsic Dignity (Sulmasy)",def:"The most fundamental form — inherent worth that cannot be given or taken away. Every human has it simply by being human."},
+        {term:"Attributed Dignity",def:"Worth or value assigned by others based on social recognition, roles, or achievements."},
+        {term:"Inflorescent Dignity",def:"The value generated when a person practices human excellence — developing moral, intellectual, and social capacities (Aristotle's eudaimonia)."},
+        {term:"UDHR (1948)",def:"Universal Declaration of Human Rights — places dignity as the normative foundation from which all rights derive."},
+        {term:"Dignity: Descriptive vs Normative",def:"Descriptively: humans have dignity. Normatively: this generates ethical imperatives about how people must be treated and institutions must be structured."},
+        {term:"Why Only Humans Are Ethical",def:"Humans possess conscious rational choice — the capacity to reflect and deliberately decide. Animals act primarily on instinct."},
+      ]},
+      { name:"Ch.2 — Freedom", cards:[
+        {term:"Freedom (Definition)",def:"The capacity to make meaningful choices — to act or not act in pursuit of one's goals without arbitrary coercion."},
+        {term:"Sartre on Freedom",def:"'Humans are absolutely free.' Radical freedom implies radical responsibility — we cannot blame others for our choices."},
+        {term:"Gabriel Marcel on Freedom",def:"Freedom is a divine gift that allows humans to make choices important to their self-actualization (first French Existentialist)."},
+        {term:"Lao Tzu on Freedom",def:"Responsibility in freedom lies in choosing actions that result in peaceful coexistence with others."},
+        {term:"Freedom Without Responsibility",def:"Described as 'arbitrary and ruinous' — violates others' dignity and undermines the common good."},
+        {term:"Authentic Freedom",def:"Not mere absence of constraint, but the capacity to choose in accordance with reason, values, and responsibility for others."},
+        {term:"Freedom & Dignity",def:"Freedom is grounded in dignity — the capacity to choose is what makes humans moral agents and bearers of dignity."},
+      ]},
+      { name:"Ch.3 — Responsibility & Ethical Theories", cards:[
+        {term:"Personal Responsibility",def:"Managing one's own life with integrity, virtue, and moral discipline."},
+        {term:"Social Responsibility",def:"Recognizing that actions affect others, and actively fostering justice, social cohesion, and mutual respect."},
+        {term:"Global Responsibility",def:"Extending moral accountability to all of humanity, future generations, and the natural environment — the highest level of ethical accountability."},
+        {term:"Moral Responsibility",def:"Being accountable for one's choices and their effects on others — requires freedom, knowledge, and absence of coercion."},
+        {term:"Deontology (Kant)",def:"Moral worth comes from acting out of duty — not outcomes, self-interest, or anticipated gain. The intention is what matters."},
+        {term:"Consequentialism / Utilitarianism",def:"Moral decisions based on outcomes: identify affected parties → evaluate benefits/harms → choose maximum net utility."},
+        {term:"Virtue Ethics (Aristotle)",def:"Moral responsibility through habituated character traits: honesty, courage, justice, compassion. We become good by doing good repeatedly."},
+        {term:"Criticism of Utilitarianism",def:"Can justify severe harm to a minority if the majority benefits. Nozick (1974): rights as side-constraints prevent this."},
+      ]},
+    ],
+    questions:[
+      {q:"According to Sulmasy, which type of dignity is assigned by others based on social relationships or achievements?",correct:"Attributed dignity",opts:["Intrinsic dignity","Inflorescent dignity","Attributed dignity","Relational dignity"],diff:"m",exp:"Attributed dignity is the worth assigned by society based on recognition, roles, or achievements."},
+      {q:"Intrinsic dignity is distinguished from other forms primarily because it:",correct:"Cannot be taken away — it belongs to every human simply by being human",opts:["Can be earned through good behavior","Is given by society based on achievements","Cannot be taken away — it belongs to every human simply by being human","Is only recognized in legal systems"],diff:"m",exp:"Intrinsic dignity is inalienable and universal — no achievement or recognition needed."},
+      {q:"Jean-Paul Sartre's claim that 'humans are absolutely free' implies:",correct:"Humans must take full responsibility for how they use their freedom",opts:["Freedom is limited by social norms","Humans must take full responsibility for how they use their freedom","Freedom applies only in the political sphere","Humans are free only when following moral rules"],diff:"m",exp:"Sartre: radical freedom = radical responsibility. We cannot blame others for what we choose."},
+      {q:"Freedom exercised WITHOUT responsibility becomes:",correct:"Arbitrary and even ruinous",opts:["True freedom","Arbitrary and even ruinous","The highest personal expression","Socially beneficial"],diff:"e",exp:"Freedom without responsibility violates others' dignity and undermines the common good."},
+      {q:"Kant's deontological theory holds that moral value is determined by:",correct:"The intention to act according to duty — not self-interest or anticipated gain",opts:["The outcome and consequences produced","The majority's preference","The intention to act according to duty — not self-interest or anticipated gain","The cultural norms of society"],diff:"m",exp:"Kant: moral worth comes from duty-based intention, not consequences."},
+      {q:"A key criticism of utilitarianism is that it:",correct:"Can be used to justify severe harm to a minority if the majority benefits",opts:["Is too focused on individual rights","Can be used to justify severe harm to a minority if the majority benefits","Ignores consequences","Requires perfect knowledge of all duties"],diff:"m",exp:"Nozick (1974): utilitarianism can marginalize minorities — the few can be overridden for the many."},
+      {q:"Virtue ethics, associated with Aristotle, evaluates moral responsibility primarily through:",correct:"The moral character and virtuous habits of the agent",opts:["Consequences of actions","Adherence to fixed rules","The moral character and virtuous habits of the agent","Greatest good for greatest number"],diff:"m",exp:"Virtue ethics centers character — formed through repeated good actions (habituation)."},
+      {q:"Global responsibility is distinguished from personal and social responsibility by:",correct:"Extending accountability to all humanity, future generations, and the natural environment",opts:["Applying only to world leaders","Extending accountability to all humanity, future generations, and the natural environment","Being the same as social responsibility applied globally","Focusing solely on environmental concerns"],diff:"m",exp:"Global responsibility is the broadest scope — intergenerational and ecological in character."},
+      {q:"The UDHR (1948) places dignity as:",correct:"The normative foundation from which all human rights derive",opts:["A legal privilege granted by governments","The normative foundation from which all human rights derive","A religious concept applicable only in faith communities","A cultural value that varies across nations"],diff:"m",exp:"The UDHR grounds rights to freedom, equality, and justice in the recognition of human dignity."},
+      {q:"Gabriel Marcel viewed freedom as:",correct:"A divine gift enabling self-actualization through meaningful personal choices",opts:["A political right granted by the state","A divine gift enabling self-actualization through meaningful personal choices","Absolute freedom with no restrictions","Rational autonomy grounded in the categorical imperative"],diff:"m",exp:"Marcel (first French Existentialist): freedom is God-given for personal self-actualization."},
+    ]
+  },
+  {
+    id:"u3", label:"UNIT 3", color:"#5ECFBE",
+    title:"Indigenous Diversity & Relativism", subtitle:"Chapters 1–2",
+    chapters:[
+      { name:"Ch.1 — Cultural Relativism", cards:[
+        {term:"Culture",def:"The 'way of life' of a group — traditions, customs, beliefs, values, history, art, language, and power dynamics."},
+        {term:"Symbol",def:"A mark, sign, or word representing an idea or relationship with significant cultural meaning. From Greek 'symbolon' (token)."},
+        {term:"Language",def:"A complex symbol system enabling verbal and written communication within a shared culture."},
+        {term:"Beliefs",def:"Assumptions or convictions held to be true by an individual or group, even without proof."},
+        {term:"Values",def:"Principles or standards guiding what is important in life; they motivate attitudes and actions."},
+        {term:"Norms",def:"Shared expectations and rules that guide behavior within social groups. Learned from parents, teachers, and peers."},
+        {term:"Cultural Relativism",def:"The belief that moral codes are culture-specific and cannot be judged by an outside standard. No culture is objectively superior."},
+        {term:"Franz Boas",def:"German anthropologist who stated: 'civilization is not something absolute, but relative — our ideas are true only as far as our civilization goes.'"},
+        {term:"Ethnocentrism",def:"Coined by William Graham Sumner. The tendency to view the world from one's own culture, believing it is the 'right' or 'only' way."},
+        {term:"Rachels' 6 Claims",def:"1) Different societies have different codes. 2) The code determines what's right. 3) No objective standard exists. 4) Our code has no special status. 5) No universal truth. 6) We should be tolerant."},
+        {term:"Advantage of Relativism 1",def:"Warns us against assuming our preferences are the absolute rational standard (reduces arrogance)."},
+        {term:"Advantage of Relativism 2",def:"Teaches us to keep an open mind and be more amenable to discovering truth."},
+        {term:"Consequence 1 (Rachels)",def:"We could no longer say the customs of other societies are morally inferior to our own."},
+        {term:"Consequence 2 (Rachels)",def:"We could decide right and wrong only by consulting our own society's standards."},
+        {term:"Consequence 3 (Rachels)",def:"Moral progress becomes impossible — we cannot call abolishing slavery an 'improvement.'"},
+        {term:"Rachels' Welfare Framework",def:"Evaluate practices by: (1) Does it promote or hinder the welfare of those affected? (2) Is there a better alternative?"},
+        {term:"David Copp on Moral Facts",def:"'Our moral beliefs do not cause moral facts.' Moral facts exist independently of what individuals or societies believe — a rejection of moral subjectivism."},
+      ]},
+      { name:"Ch.2 — Filipino Values & Universal Values", cards:[
+        {term:"Colonial Mentality",def:"Internalized attitude of ethnic or cultural inferiority felt by people as a result of colonization by Spain, America, and Japan."},
+        {term:"Makapamilya",def:"Family-centeredness. Genuine love for immediate and extended family — the primary social unit for Filipinos."},
+        {term:"Pakikipagkapwa-tao",def:"Filipino standard of benevolence and goodness toward others. The moral compass of Filipino psychology (Kapwa Theory)."},
+        {term:"Pagiging Matatag / Matiisin / Maparaan",def:"Flexibility, adaptability, resilience, and tenacity under adversity."},
+        {term:"Pagiging Masayahin",def:"Cheerful disposition and humor that allows Filipinos to weather extreme hardships."},
+        {term:"Pagiging Masipag at Matiyaga",def:"Hardworking and industrious — willingness to take on difficult jobs."},
+        {term:"Pagiging Makadiyos at Madasalin",def:"Deep faith in God and being prayerful — a major source of Filipino resilience and optimism."},
+        {term:"Kanya-Kanya Syndrome",def:"Selfish, self-serving attitude — forsaking the common good for personal power, privilege, and status."},
+        {term:"Crab Mentality (Utak Talangka)",def:"Pulling others down to prevent their success — like crabs in a basket pulling each other down."},
+        {term:"Manana Habit",def:"Procrastination — putting off until tomorrow what can be done today ('bukas na lang' / 'mamaya na lang')."},
+        {term:"Filipino Time",def:"Disregard for punctuality and scheduled time — a well-known negative Filipino trait."},
+        {term:"Ningas Kugon",def:"Short-lived enthusiasm that fades quickly — like kugon grass that burns bright and fast."},
+        {term:"Lack of Self-Discipline",def:"Tendency to disregard or bend rules for personal benefit. Seen in queuing habits and adherence to laws."},
+        {term:"Bahala Na",def:"Fatalistic attitude of leaving things to fate or Divine Providence instead of acting through reason."},
+        {term:"Universal Ethical Values",def:"Do not kill · Tell the truth · Care for the young · Trustworthiness · Respect · Responsibility · Fairness · Caring · Citizenship"},
+        {term:"Filipino Identity Shaped By",def:"Family, language, history, religion, economy, politics, media, and colonial experience."},
+      ]},
+    ],
+    questions:[
+      {q:"Who coined the term 'ethnocentrism'?",correct:"William Graham Sumner",opts:["Franz Boas","William Graham Sumner","James Rachels","John Locke"],diff:"e",exp:"Sumner coined ethnocentrism to describe judging other cultures by one's own as the sole standard."},
+      {q:"What is cultural relativism?",correct:"Moral codes are culture-specific and cannot be judged by outside standards",opts:["All cultures are equal in every way","Moral codes are culture-specific and cannot be judged by outside standards","Western values are universal","Culture doesn't affect morality"],diff:"e",exp:"Cultural relativism holds there is no universal standard to judge one culture's moral code over another."},
+      {q:"Which Rachels consequence makes moral progress IMPOSSIBLE?",correct:"We cannot call any change an 'improvement' — that implies a standard beyond culture",opts:["We must tolerate all cultural practices","We cannot call any change an 'improvement' — that implies a standard beyond culture","Laws become irrelevant","All cultures become indistinguishable"],diff:"m",exp:"If all moral codes are equally valid, moral reform or progress cannot be called an 'improvement.'"},
+      {q:"What are Rachels' TWO criteria for evaluating cultural practices?",correct:"Does it promote/hinder welfare? Is there a better alternative?",opts:["Is it old? Is it widely practiced?","Does it promote/hinder welfare? Is there a better alternative?","Is it legal? Is it traditional?","Does it make people happy? Is it efficient?"],diff:"h",exp:"Rachels provides an internal test: welfare promotion and availability of better alternatives."},
+      {q:"What does 'Ningas Kugon' describe?",correct:"Short-lived enthusiasm that fades quickly",opts:["Deep family loyalty","Short-lived enthusiasm that fades quickly","Leaving things to fate","Selfish attitude toward others"],diff:"e",exp:"Ningas Kugon: cogon grass burns brightly but dies fast — enthusiasm without follow-through."},
+      {q:"What does 'Bahala Na' represent?",correct:"Fatalistic attitude of leaving things to fate or Divine Providence",opts:["Hard work and perseverance","Family loyalty above all","Fatalistic attitude of leaving things to fate or Divine Providence","Community spirit"],diff:"e",exp:"Bahala Na becomes problematic when it leads to passive resignation instead of rational engagement."},
+      {q:"What is 'Crab Mentality' (Utak Talangka)?",correct:"Pulling others down to prevent their success",opts:["Being overly helpful to others","Pulling others down to prevent their success","Procrastinating on tasks","Abandoning tasks midway"],diff:"e",exp:"Crab mentality: like crabs pulling each other down to prevent escape — active sabotage of others' success."},
+      {q:"Which trait refers to internalized inferiority due to colonization?",correct:"Colonial Mentality",opts:["Ningas Kugon","Bahala Na","Colonial Mentality","Kanya-Kanya Syndrome"],diff:"e",exp:"Colonial mentality: internalized ethnic/cultural inferiority from centuries of colonization by Spain, the US, and Japan."},
+      {q:"What does 'Pakikipagkapwa-tao' refer to?",correct:"Filipino standard of benevolence and goodness toward others",opts:["Procrastination","Family-centeredness","Filipino standard of benevolence and goodness toward others","Short-lived enthusiasm"],diff:"e",exp:"Pakikipagkapwa-tao is the moral compass of Filipino psychology — shared humanity and goodness."},
+      {q:"David Copp's statement that 'our moral beliefs do not cause moral facts' rejects:",correct:"Moral subjectivism",opts:["Moral absolutism","Moral relativism","Moral subjectivism","Moral realism"],diff:"h",exp:"Copp rejects moral subjectivism — moral facts exist independently of what any person or society believes."},
+    ]
+  },
+  {
+    id:"u4", label:"UNIT 4", color:"#B0A0D0",
+    title:"Theories of Right Action", subtitle:"Rights · Liberty · Welfare · Kant",
+    chapters:[
+      { name:"Meta-Ethics & Moral Theory", cards:[
+        {term:"Moral Theory (3 Parts)",def:"(1) A moral standard — criterion of right/wrong. (2) Moral principles — categorizing actions. (3) Moral judgments — statements about particular actions."},
+        {term:"Meta-Ethics",def:"Investigates the nature of morality itself — whether moral facts exist, what moral language means, and how moral judgments are justified."},
+        {term:"Normative Ethics",def:"Prescribes how moral choices SHOULD be made. Encompasses utilitarianism, deontology, and virtue ethics."},
+        {term:"Applied Ethics",def:"Applies ethical theory to real-world situations: medical ethics, business ethics, environmental ethics."},
+        {term:"Moral Realism",def:"The view that objective moral facts exist independently of human beliefs or feelings."},
+        {term:"Moral Subjectivism",def:"The view that moral facts are created by individual or social beliefs/feelings. Rejected by Copp."},
+      ]},
+      { name:"Rights Ethics", cards:[
+        {term:"What Is a Right?",def:"A justified moral claim that others are obligated to respect. Justification depends on standards acknowledged by society generally."},
+        {term:"Moral Rights vs Legal Rights",def:"Moral rights are justified by moral standards (not necessarily in law). Legal rights are formally codified. Laws can be unjust."},
+        {term:"Rights Are Relational",def:"Rights require other people to exist. If you were the only person on Earth, rights would be irrelevant. Rights always correspond to responsibilities."},
+        {term:"Locke's Natural Rights",def:"John Locke: humans have natural rights — (1) Life, (2) Liberty, (3) Property. Source: Two Treatises of Government (1689)."},
+        {term:"Nozick's Side-Constraints",def:"Robert Nozick: rights are side-constraints that limit what others (including the state) may do, even for good outcomes."},
+        {term:"Negative Rights",def:"Rights requiring others NOT to interfere. Examples: freedom of speech, freedom of religion, right to privacy."},
+        {term:"Positive Rights",def:"Rights requiring others or institutions TO PROVIDE something. Examples: right to education, healthcare, basic welfare."},
+        {term:"Core Question — Rights Ethics",def:"NOT 'Does this maximize happiness?' BUT 'Does this violate anyone's moral rights?' If yes → wrong, regardless of consequences."},
+      ]},
+      { name:"Kant's Duty Ethics", cards:[
+        {term:"Kant's Core Principle",def:"'Act in such a way that you treat humanity, whether in your own person or in that of another, always as an end and never merely as a means.'"},
+        {term:"What Is an 'End'?",def:"Something with intrinsic value — valuable in itself. Humans are rational, can make choices, therefore have dignity, not a price."},
+        {term:"What Is a 'Mere Means'?",def:"Using, manipulating, deceiving, or ignoring someone's consent purely for your own benefit — denying their rational autonomy."},
+        {term:"Example: Lying (Kant)",def:"Lying to get money: you manipulate their decision, they cannot make an informed choice. This treats them as a mere means."},
+        {term:"Example: Borrowing with No Intent to Repay",def:"Exploits their trust. Treats their rationality as something to manipulate. Does not respect their freedom to choose based on truth."},
+        {term:"Treating Someone as an End",def:"Obtain consent · be truthful · respect their decisions · do not manipulate · recognize their equal moral worth."},
+        {term:"Kant: Morality Is Grounded in Dignity",def:"Lying, manipulation, and slavery are absolutely prohibited — they reduce a person to a mere object or tool."},
+        {term:"Kant on Liberty",def:"Liberty is the capacity of rational beings to act according to moral law they give to themselves (rational autonomy) — not mere freedom to do anything."},
+        {term:"Categorical Imperative",def:"Kant's supreme moral law: act only according to principles you could will to be universal laws. Treat humanity always as an end, never merely as a means."},
+      ]},
+      { name:"Liberty Ethics", cards:[
+        {term:"Locke on Liberty",def:"Freedom from ARBITRARY POWER. Not unlimited freedom, but freedom from being subject to the arbitrary will of another. (Two Treatises, 1689)"},
+        {term:"Mill's Harm Principle",def:"The only purpose for which power can be exercised over someone against their will is to prevent harm to OTHERS. (On Liberty, 1859)"},
+        {term:"Berlin's Negative Liberty",def:"'I am free to the degree no one interferes with my activity.' Freedom FROM external interference. Example: free speech without censorship. (Two Concepts of Liberty, 1958)"},
+        {term:"Berlin's Positive Liberty",def:"Freedom TO control one's own life and fulfill one's potential. Requires real capacity. Example: education enabling meaningful choice."},
+        {term:"Rousseau on Liberty",def:"'Man is born free, and everywhere he is in chains.' True liberty = obeying laws one gives to oneself. Moral liberty = reason over impulse. (Social Contract, 1762)"},
+        {term:"Rousseau's General Will",def:"True liberty is participation in creating laws for the community that all members help shape — democratic self-governance."},
+        {term:"Rights vs Liberty — Free Speech",def:"Rights: protect speech as a right. Liberty: protect individual freedom. Conflict: hate speech — Rights may restrict; Liberty may resist restriction."},
+        {term:"Rights vs Liberty — Vaccination",def:"Rights: protect public's right to health. Liberty: resist mandate as a violation of bodily freedom."},
+      ]},
+      { name:"Welfare & Utilitarianism", cards:[
+        {term:"Welfare (Definition)",def:"A person's well-being — what makes a person's life go well. The central question: what makes life good or better for a person?"},
+        {term:"Bentham's Utilitarianism",def:"Welfare = pleasure + absence of pain. Psychological hedonism / quantitative utilitarianism. All pleasures equal — only quantity matters."},
+        {term:"Bentham's Hedonic Calculus",def:"7 factors: intensity, duration, frequency, propinquity (nearness), fecundity (further pleasure), purity, and extent (number affected)."},
+        {term:"Bentham: 'Pushpin = Poetry'",def:"If both give equal pleasure, pushpin (a game) is as good as poetry. Pleasures are not ranked by quality, only by quantity."},
+        {term:"Act Utilitarianism (Bentham)",def:"Judge each individual action by its immediate consequences — does it maximize overall pleasure?"},
+        {term:"Mill's Utilitarianism",def:"Welfare = higher AND lower pleasures. Qualitative distinctions matter. 'Better to be Socrates dissatisfied than a fool satisfied.'"},
+        {term:"Lower Pleasures (Mill)",def:"Bodily, sensory, immediate, animal-like. Examples: physical comfort, eating, immediate gratification."},
+        {term:"Higher Pleasures (Mill)",def:"Intellectual, moral, reflective — distinctly human capacities. Examples: philosophy, art, ethical reflection."},
+        {term:"Competent Judges (Mill)",def:"Those who have experienced BOTH pleasure types — and prefer the higher ones. They are the authority on quality of pleasure."},
+        {term:"Rule Utilitarianism (Mill)",def:"Evaluate moral rules by whether following them universally produces maximum happiness — not just individual acts."},
+        {term:"Bentham vs Mill Summary",def:"Bentham: quantitative, all pleasures equal, mathematical. Mill: qualitative, some pleasures superior, moral depth considered."},
+        {term:"Rights vs Welfare: Innocent Person",def:"Punishing an innocent person to stop riots. Rights Ethics: NEVER acceptable. Utilitarian: may justify if it produces the greater good."},
+        {term:"Rights vs Welfare: Surveillance",def:"Surveillance for public safety. Rights Ethics: violates privacy. Utilitarian: acceptable if it reduces overall harm."},
+        {term:"Rights vs Welfare: Organ Donation",def:"Forced donation to save five. Rights Ethics: violates bodily rights. Utilitarian: possibly justified (5 lives > 1 life)."},
+      ]},
+    ],
+    questions:[
+      {q:"What is a 'right' in Rights Ethics?",correct:"A justified moral claim that others are obligated to respect",opts:["A legal privilege granted by the state","A justified moral claim that others are obligated to respect","A cultural tradition protected by society","A personal preference"],diff:"e",exp:"Rights are justified moral claims — grounded in moral standards, not just what the law says."},
+      {q:"What are Locke's three natural rights?",correct:"Life, Liberty, and Property",opts:["Health, Education, Housing","Life, Liberty, and Property","Freedom, Equality, Justice","Security, Privacy, Welfare"],diff:"e",exp:"Locke: humans naturally possess the rights to life, liberty, and property (Two Treatises, 1689)."},
+      {q:"What does Nozick mean by rights as 'side-constraints'?",correct:"Rights are absolute limits that cannot be crossed even for good outcomes",opts:["Rights can be suspended in emergencies","Rights are absolute limits that cannot be crossed even for good outcomes","Rights are flexible guidelines","Rights are determined by the majority"],diff:"m",exp:"Nozick: rights are not goals to maximize but firm limits on what others may do, even for good outcomes."},
+      {q:"What is the difference between negative and positive rights?",correct:"Negative = others must NOT interfere; Positive = others must PROVIDE something",opts:["Negative rights are bad; positive rights are good","Negative = others must NOT interfere; Positive = others must PROVIDE something","Negative rights are legal; positive are only moral","They are the same thing"],diff:"m",exp:"Negative rights (like free speech) require restraint; positive rights (like education) require provision."},
+      {q:"What is Kant's formula of humanity?",correct:"Treat humanity always as an end, never merely as a means",opts:["Always maximize the majority's happiness","Follow the established laws of the state","Treat humanity always as an end, never merely as a means","Do unto others as you would have done to you"],diff:"e",exp:"Kant: rational beings have inherent dignity — they must never be reduced to mere instruments."},
+      {q:"Why is lying always wrong for Kant?",correct:"It manipulates another's reasoning without consent — treating them as a mere means",opts:["It causes unhappiness to others","It breaks the law","It manipulates another's reasoning without consent — treating them as a mere means","It violates social norms"],diff:"m",exp:"Lying overrides the victim's ability to make an informed decision — denying their rational autonomy."},
+      {q:"What is Mill's Harm Principle?",correct:"Liberty may only be restricted to prevent harm to OTHERS",opts:["Liberty may be restricted for the greater good","Liberty is absolute and cannot be restricted","Liberty may only be restricted to prevent harm to OTHERS","Liberty must be approved by a majority vote"],diff:"e",exp:"Mill (On Liberty, 1859): only harm to others justifies restricting someone's freedom against their will."},
+      {q:"What is Berlin's distinction between negative and positive liberty?",correct:"Negative = freedom FROM interference; Positive = freedom TO fulfill potential",opts:["Negative is bad liberty; positive is good","Negative = freedom FROM interference; Positive = freedom TO fulfill potential","Negative is for individuals; positive is for communities","Negative is legal; positive is moral"],diff:"m",exp:"Berlin: negative liberty = absence of interference; positive liberty = actual capacity to self-determine."},
+      {q:"How does Bentham differ from Mill on welfare?",correct:"Bentham: quantity only, all pleasures equal; Mill: quality matters, higher pleasures superior",opts:["Bentham focuses on rights; Mill on freedom","Bentham: quantity only, all pleasures equal; Mill: quality matters, higher pleasures superior","Bentham was Kantian; Mill was a relativist","They agreed completely"],diff:"m",exp:"Bentham's hedonic calculus vs Mill's qualitative distinction — the central difference in their utilitarianism."},
+      {q:"Meta-ethics is primarily concerned with:",correct:"The nature of ethical properties, statements, and whether moral facts exist independently",opts:["How to apply ethics professionally","Which actions are right or wrong","The nature of ethical properties, statements, and whether moral facts exist independently","Creating enforceable moral codes"],diff:"m",exp:"Meta-ethics asks foundational questions: do moral facts exist? What does moral language mean?"},
+      {q:"Normative ethics is described as PRESCRIPTIVE. This means it:",correct:"Directs how moral choices SHOULD be made and provides criteria to judge actions",opts:["Only describes existing beliefs without judgment","Directs how moral choices SHOULD be made and provides criteria to judge actions","Documents cultural moral practices","Records historical moral events"],diff:"m",exp:"Normative ethics tells us how we ought to act — it prescribes standards rather than just describing behavior."},
+      {q:"Which scenario BEST reveals the Rights vs Welfare conflict?",correct:"Punishing an innocent person to stop riots (Rights: never; Utilitarianism: possibly justified)",opts:["Paying income taxes","Following traffic laws","Punishing an innocent person to stop riots (Rights: never; Utilitarianism: possibly justified)","Respecting another culture's traditions"],diff:"h",exp:"This scenario perfectly divides: rights ethics says never; utilitarianism may permit if the net benefit is high enough."},
+    ]
+  }
+];
+
+// ── HARD QUESTIONS (Critical Exam Mode) ──
+const HARD_QS = [
+  {u:1,q:"What most precisely distinguishes moral standards from non-moral standards according to the course?",o:["Moral standards are enforced by law; non-moral standards are not","Moral standards are universal and override other rules; non-moral standards are context-dependent","Non-moral standards are more important in professional settings","Moral standards are religious; non-moral standards are secular"],a:1,diff:"h",exp:"Moral standards: universal, override others. Non-moral (etiquette, policy, law, commandments): context-dependent."},
+  {u:1,q:"C.S. Lewis viewed moralists as 'kill-joys.' His boat analogy was intended to show that:",o:["Freedom and morality are incompatible","Morality is purely religious","Freedom should be exercised morally — considering self, others, and ultimate purpose","Laws are the only valid moral authority"],a:2,diff:"h",exp:"Lewis: three aspects of moral freedom — Personal virtue, Interpersonal harmony, and Ultimate End/purpose."},
+  {u:1,q:"A hospital administrator must choose between keeping a whistleblower employed (harming institutional reputation) or firing them (harming truth). What type of dilemma is this?",o:["Personal","Structural","Organizational","Cultural"],a:2,diff:"h",exp:"An organizational dilemma involves difficult decisions within an institution with direct implications for its members."},
+  {u:2,q:"Kant's moral theory states that the moral worth of an action is determined by the agent's intention to act from duty alone. Which example BEST illustrates moral worth in Kant's sense?",o:["A doctor saves a patient to earn a bonus","A soldier refuses an unjust order solely because duty requires it — not from self-interest or emotion","A politician donates to charity for publicity","A student studies only to pass the exam"],a:1,diff:"h",exp:"Kantian moral worth: acting from duty alone — not inclination, pleasure, or self-interest. The soldier refusing orders purely from duty."},
+  {u:2,q:"'Freedom without responsibility is arbitrary and ruinous.' Which thinker's view MOST directly supports this claim?",o:["Aristotle — because virtue comes from habit","Sartre — radical freedom demands radical responsibility; freedom without it is bad faith","Locke — because natural rights require legal enforcement","Marcel — because freedom is a divine gift"],a:1,diff:"h",exp:"Sartre: absolute freedom implies absolute responsibility. Using freedom without responsibility is bad faith (mauvaise foi)."},
+  {u:2,q:"Utilitarianism's 'organ harvest' thought experiment (killing one healthy person to save five) reveals:",o:["Utilitarianism fully endorses this","Utilitarianism is not consequentialist","A core tension: utilitarianism can marginalize the few for the many — acknowledged as its key limitation","Doctors are exempt from utilitarian reasoning"],a:2,diff:"h",exp:"The course explicitly raises this as a key criticism: utilitarianism can justify severe harm to a minority if the majority benefits."},
+  {u:3,q:"Cultural relativism and ethnocentrism are often confused. The key conceptual difference is:",o:["They are the same — both reject universal standards","Cultural relativism suspends judgment (no culture is superior); ethnocentrism asserts one's own culture IS the superior standard","Ethnocentrism is relativism applied internationally","Relativism rejects one's own culture; ethnocentrism accepts all cultures"],a:1,diff:"h",exp:"Cultural relativism: no judgment. Ethnocentrism (Sumner): one's own culture is the standard. Opposite evaluative moves."},
+  {u:3,q:"Rachels' Claim 3 ('there is no objective standard to judge one society's code better than another's') is considered MORE foundational than Claim 5 ('no universal moral truth') because:",o:["Claim 3 is less important","Claim 3 is the epistemological foundation — remove the standard and universalism collapses; Claim 5 is a consequence of Claim 3","They are equivalent","Claim 5 directly denies God's existence"],a:1,diff:"h",exp:"Claim 3 removes the very ground on which universal moral truth could stand — Claim 5 follows from it."},
+  {u:3,q:"A Filipino grad student abroad dismisses Filipino intellectual traditions as inferior to Western ones. This MOST directly illustrates:",o:["Ningas kugon — rooted in agriculture","Kanya-kanya — rooted in tribalism","Colonial mentality — internalized inferiority from centuries of colonization","Bahala na — rooted in Catholic fatalism"],a:2,diff:"h",exp:"Colonial mentality: internalized ethnic/cultural inferiority from colonization. Preferring foreign over indigenous traditions is textbook colonial mentality."},
+  {u:4,q:"Kant says we must treat people as ends, never merely as means. But we 'use' people all the time (doctors, employees). The crucial distinction is:",o:["Any use is treating someone as a mere means","Kant's rule applies only in personal relationships","'Merely' is key — you can use someone as a means AND an end; what's prohibited is treating them ONLY as a tool (manipulation, deception, ignoring consent)","Kant's rule applies only to strangers"],a:2,diff:"h",exp:"Key word: merely. A fair employment contract uses someone as a means but also respects their dignity and consent — that's not 'merely.'"},
+  {u:4,q:"Isaiah Berlin's positive liberty could be used to justify WHICH type of government intervention?",o:["Removing all taxes","Censoring hate speech","Providing public education to ensure people have the real capacity to make meaningful choices","Banning political parties"],a:2,diff:"h",exp:"Positive liberty (freedom TO) requires actual capacity — education, healthcare, etc. This justifies provision programs."},
+  {u:4,q:"Mill's harm principle says restrict freedom only to prevent harm to others. In a pandemic, unvaccinated individuals may spread disease. Does this SUPPORT vaccine mandates?",o:["No — personal health decisions never harm others","Yes — spreading a contagious disease to others constitutes harm to others, which justifies restriction under Mill's principle","No — only direct, intentional harm counts","Yes — but only if the majority agrees"],a:1,diff:"h",exp:"Mill: harm to others justifies restriction. Spreading a contagious disease is indirect but real harm to others — the harm principle can support mandates."},
+];
+
+// ── CRITICAL THINKING QUESTIONS ──
+const CT_QS = [
+  {u:1,q:"C.S. Lewis argued that moralists are not 'kill-joys' but guides to authentic freedom. Do you agree that morality enhances rather than restricts human freedom? Give a concrete example.",hint:"Think about moral rules around honesty or promise-keeping. Do they restrict you, or do they make trust and meaningful relationships possible? Consider the boat analogy: without steering, is the boat more or less free?"},
+  {u:1,q:"Some non-moral standards (like laws) can be unjust. Who decides when a law is unjust enough to be disobeyed? What moral framework would you use?",hint:"Think about civil disobedience (MLK, Gandhi). Consider: what makes a law unjust? Is disobeying an unjust law itself moral? How do moral standards override legal ones?"},
+  {u:2,q:"Sartre says humans are 'condemned to be free' — we cannot escape choice, even choosing not to choose is a choice. Do you think this radical freedom is liberating or terrifying? What responsibility does it place on us?",hint:"Think about situations where people say 'I had no choice.' Is this ever really true? Consider the difference between freedom as a burden vs freedom as dignity."},
+  {u:2,q:"Is there a tension between intrinsic dignity (every person has equal worth) and inflorescent dignity (excellence raises worth)? Can both be true at once?",hint:"Consider: if everyone has equal intrinsic dignity, does rewarding excellence contradict that? Or are they measuring different things entirely?"},
+  {u:3,q:"James Rachels argues cultural relativism leads to dangerous consequences — including that we 'could no longer say the customs of other societies are morally inferior to our own.' Does this mean we cannot condemn historical atrocities? How do we balance cultural tolerance with universal moral standards?",hint:"Think about whether tolerance is always a virtue. Consider Rachels' own criteria: does a practice promote or hinder human welfare? Can welfare be a cross-cultural standard?"},
+  {u:3,q:"Filipino traits like 'bahala na' and 'ningas kugon' are often blamed for slow national development. But are these truly character flaws, or are they rational adaptations to centuries of colonialism and poverty? When is labeling a cultural trait 'negative' itself an act of ethnocentrism?",hint:"Consider the historical origins of these traits. Think about whether judging them as 'negative' uses a Western standard. How might colonial mentality itself distort self-evaluation?"},
+  {u:4,q:"Can individual rights ever be sacrificed for the greater good? Give a real-world example and defend your position.",hint:"Think about COVID vaccine mandates, eminent domain laws, or wartime conscription. How would a rights theorist (Nozick) vs. a utilitarian respond?"},
+  {u:4,q:"Is Mill's distinction between 'higher' and 'lower' pleasures elitist? Who gets to decide which pleasures are 'higher'?",hint:"Consider: does this privilege educated or intellectual lifestyles? What are the implications for welfare policy? What would Bentham say?"},
+  {u:4,q:"Berlin distinguishes negative and positive liberty. Could too much focus on negative liberty actually reduce meaningful freedom? Explain.",hint:"If you're free from government interference but too poor to afford food or education, how 'free' are you? Does positive liberty require positive rights?"},
+  {u:4,q:"A student posts offensive political content online. Should free speech (liberty) protect this, or should others' rights to dignity override it? How do you decide?",hint:"Apply the Harm Principle (Mill), rights ethics (does it violate others' rights?), and Kant's formula. Do they give the same answer?"},
+];
+
+// ── STUDY GUIDE DATA ──
+const STUDY_GUIDE = [
+  {
+    unit:"UNIT 1", color:"#C8A96E",
+    title:"Intro to Ethics & Moral Reasoning",
+    chapters:[
+      {title:"Ethics & Morality",points:["Ethics: philosophical study of right and wrong. Greek root: ethos (character/custom).","Morality: personal and social rules of conduct. Latin root: mos (disposition), coined by Cicero.","Aristotle: the highest human goal is eudaimonia (flourishing) — achieved through virtue and habit.","Why study ethics? Decision-making, professional duties, critical thinking, responsibility, social harmony."]},
+      {title:"Moral vs Non-Moral Standards",points:["Moral standards: universal, override other rules, apply to everyone regardless of culture.","Non-moral standards: context-dependent (etiquette, policy, law, religious commandments).","Law can be unjust — moral standards may require disobedience to unjust laws.","Etiquette varies by culture; it is a non-moral, social standard."]},
+      {title:"Moral Experiences & Dilemmas",points:["Moral experience: situations where our choices have consequences for others, calling values into question.","Moral dilemma: two+ morally justifiable options, only one can be chosen.","Three levels: Personal, Organizational, Structural (systemic/societal implications).","Not every problem is a moral one — moral problems involve obligations, rights, or significant harm."]},
+    ]
+  },
+  {
+    unit:"UNIT 2", color:"#E07585",
+    title:"Dignity, Freedom & Responsibility",
+    chapters:[
+      {title:"Human Dignity",points:["Three types (Sulmasy): Intrinsic (inalienable, universal), Attributed (by others), Inflorescent (through excellence/eudaimonia).","UDHR (1948): dignity is the normative foundation of all human rights.","Only humans are ethical: we have conscious rational choice; animals act on instinct.","Dignity operates descriptively (humans have it) and normatively (generates ethical obligations)."]},
+      {title:"Freedom",points:["Sartre: humans are absolutely free — radical freedom = radical responsibility.","Gabriel Marcel: freedom is a divine gift for self-actualization.","Lao Tzu: freedom must be exercised toward peaceful coexistence.","Freedom without responsibility = arbitrary and ruinous.","Authentic freedom: choosing in accordance with reason and responsibility for others."]},
+      {title:"Responsibility & Ethical Theories",points:["Personal responsibility: managing oneself with integrity and moral discipline.","Social responsibility: recognizing impact on others, fostering justice and mutual respect.","Global responsibility: accountability to all humanity, future generations, and environment.","Deontology (Kant): moral worth from duty, not outcomes.","Utilitarianism: maximize net utility for all affected parties.","Virtue ethics (Aristotle): character formed through habituated good actions.","Criticism of utilitarianism: can marginalize minorities for majority benefit (Nozick)."]},
+    ]
+  },
+  {
+    unit:"UNIT 3", color:"#5ECFBE",
+    title:"Indigenous Diversity & Relativism",
+    chapters:[
+      {title:"Cultural Relativism",points:["Culture: way of life including symbols, language, beliefs, values, norms.","Franz Boas: civilization is relative — our ideas are true only within our civilization.","William Graham Sumner coined 'ethnocentrism': viewing the world through one's own culture as the standard.","James Rachels' 6 claims: different codes, code determines right, no objective standard, no special status for own code, no universal truth, tolerate others.","Two advantages of relativism: reduce arrogance, keep an open mind.","Three dangers: no moral comparison, no moral progress possible, moral reform becomes meaningless.","Rachels' test: (1) Does it promote welfare? (2) Is there a better alternative?"]},
+      {title:"Filipino Values",points:["Positive traits: Pakikipagkapwa-tao (shared humanity), resilience, faith, industriousness, cheerfulness.","Negative traits: Kanya-kanya (selfishness), Crab mentality (sabotaging others), Manana habit (procrastination), Filipino time, Ningas kugon (short-lived enthusiasm), lack of self-discipline, Bahala Na (fatalism), Colonial mentality.","Universal/core values: do not kill, honesty, care for young, trustworthiness, respect, responsibility, fairness, caring, citizenship.","Filipino identity shaped by: family, language, history, religion, economy, politics, media, colonial experience."]},
+    ]
+  },
+  {
+    unit:"UNIT 4", color:"#B0A0D0",
+    title:"Theories of Right Action",
+    chapters:[
+      {title:"Meta-Ethics & Moral Theory",points:["Three parts of a moral theory: moral standard, moral principles, moral judgments.","Meta-ethics: nature of morality itself — do moral facts exist? What does moral language mean?","Normative ethics: prescriptive — how we SHOULD act (utilitarianism, deontology, virtue ethics).","Applied ethics: real-world application (medical, business, environmental ethics).","Copp: moral beliefs don't cause moral facts — rejects moral subjectivism."]},
+      {title:"Rights Ethics",points:["A right: justified moral claim others must respect.","Moral vs legal rights: laws can be unjust; moral rights exist independently.","Locke: natural rights — Life, Liberty, Property (Two Treatises, 1689).","Nozick: rights as side-constraints — firm limits even for good outcomes.","Negative rights: non-interference (free speech, privacy). Positive rights: provision (education, healthcare).","Core question: does this violate anyone's moral rights? If yes → wrong, regardless of outcomes."]},
+      {title:"Kant's Duty Ethics",points:["Formula of humanity: treat people always as ends, never merely as means.","'Merely' is key: using someone as a means AND respecting their dignity is permissible.","Lying = treating someone as a mere means: you override their rational decision-making.","Dignity prohibits manipulation, deception, coercion, ignoring consent.","Categorical Imperative: act only by principles you could will to be universal laws.","Kant's liberty: rational autonomy — acting by moral law you give yourself."]},
+      {title:"Liberty Ethics",points:["Locke: freedom from arbitrary power, not unlimited freedom.","Mill's harm principle: restrict freedom ONLY to prevent harm to others (On Liberty, 1859).","Berlin's negative liberty: freedom FROM interference. Positive liberty: freedom TO fulfill potential.","Rousseau: true liberty = obeying self-given laws through the general will (Social Contract, 1762).","Rights vs liberty: vaccine mandates, hate speech, surveillance — each reveals the tension."]},
+      {title:"Welfare & Utilitarianism",points:["Bentham: welfare = pleasure + absence of pain; all pleasures equal (hedonic calculus, 7 factors).","Hedonic calculus: intensity, duration, frequency, propinquity, fecundity, purity, extent.","Mill: higher (intellectual, moral) pleasures are qualitatively superior to lower (bodily) pleasures.","Competent judge: has experienced both pleasure types and prefers the higher.","Bentham: act utilitarianism. Mill: rule utilitarianism.","Rights vs welfare: punishing the innocent, surveillance, forced organ donation — different answers."]},
+    ]
+  },
+];
+
+// ══════════════════════════════════════════════════════════
+// ═════════════════  STATE & HELPERS  ══════════════════════
+// ══════════════════════════════════════════════════════════
+let fcCards=[], fcIdx=0, fcKnown=new Set(), fcColor="#C8A96E";
+let qzQs=[], qzIdx=0, qzScore=0, qzWrong=[], qzColor="#C8A96E";
+let currentScreen = 'home';
+
+function shuffle(arr){return [...arr].sort(()=>Math.random()-.5);}
+
+function showScreen(id){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-pill').forEach(p=>p.classList.remove('active'));
+  const el = document.getElementById('s-'+id);
+  el.classList.add('active');
+  el.classList.remove('fade');
+  void el.offsetWidth;
+  el.classList.add('fade');
+  const pill = [...document.querySelectorAll('.nav-pill')].find(p=>p.textContent.toLowerCase().includes(id.split('-')[0]));
+  if(pill) pill.classList.add('active');
+  currentScreen = id;
+  window.scrollTo(0,0);
+}
+
+function getAllCards(){return UNITS.flatMap(u=>u.chapters.flatMap(ch=>ch.cards.map(c=>({...c,unit:u.label,color:u.color,chapter:ch.name}))));}
+function getAllQs(){return UNITS.flatMap(u=>u.questions.map(q=>({...q,unit:u.label,color:u.color})));}
+
+// ══════════════════════════════════════════════════════════
+// ═════════════════  HOME  ═════════════════════════════════
+// ══════════════════════════════════════════════════════════
+function renderHome(){
+  const grid = document.getElementById('unit-grid');
+  grid.innerHTML = '';
+  UNITS.forEach(u=>{
+    const fc = u.chapters.flatMap(ch=>ch.cards).length;
+    const qz = u.questions.length;
+    const div = document.createElement('div');
+    div.className = 'unit-card';
+    div.style.borderLeft = `3px solid ${u.color}`;
+    div.innerHTML = `
+      <div class="mono" style="font-size:9px;letter-spacing:4px;color:${u.color};margin-bottom:8px;">${u.label}</div>
+      <div class="serif" style="font-size:16px;font-weight:700;line-height:1.25;margin-bottom:4px;color:#F0EDE6;">${u.title}</div>
+      <div class="mono" style="font-size:10px;color:#444;letter-spacing:1px;margin-bottom:4px;">${u.subtitle}</div>
+      <div class="mono" style="font-size:9px;color:#333;margin-bottom:0;">${fc} cards · ${qz} questions</div>
+      <div class="unit-btns">
+        <button onclick="startFC('${u.id}')" class="ub hov" style="border-color:${u.color}44;color:${u.color};font-size:10px;letter-spacing:2px;">CARDS</button>
+        <button onclick="startQZ('${u.id}','standard')" class="ub hov" style="background:${u.color};color:#09080F;font-size:10px;letter-spacing:2px;font-weight:600;border-color:${u.color};">QUIZ</button>
+      </div>`;
+    grid.appendChild(div);
+  });
+}
+
+// ══════════════════════════════════════════════════════════
+// ═════════════════  FLASHCARDS  ═══════════════════════════
+// ══════════════════════════════════════════════════════════
+function startFC(uid){
+  const unit = UNITS.find(u=>u.id===uid);
+  const raw = uid==='all' ? getAllCards() : unit.chapters.flatMap(ch=>ch.cards.map(c=>({...c,unit:unit.label,color:unit.color,chapter:ch.name})));
+  fcCards = shuffle(raw);
+  fcIdx=0; fcKnown=new Set();
+  renderFC();
+  showScreen('flashcards');
+}
+
+function shuffleFC(){fcCards=shuffle(fcCards);fcIdx=0;fcKnown=new Set();renderFC();}
+
+function renderFC(){
+  const card = fcCards[fcIdx];
+  fcColor = card.color;
+  document.getElementById('fc-label').textContent=(card.unit||'ALL')+' · FLASHCARDS';
+  document.getElementById('fc-label').style.color=fcColor;
+  document.getElementById('fc-count').textContent=(fcIdx+1)+' / '+fcCards.length;
+  document.getElementById('fc-pbar').style.width=((fcIdx/fcCards.length)*100)+'%';
+  document.getElementById('fc-pbar').style.background=fcColor;
+  document.getElementById('fc-known').textContent=fcKnown.size+' KNOWN';
+  document.getElementById('fc-term').textContent=card.term;
+  document.getElementById('fc-def').textContent=card.def;
+  document.getElementById('fc-chapter').textContent=card.chapter||'';
+  document.getElementById('fc-front').style.borderTopColor=fcColor;
+  document.getElementById('fc-back').style.borderTopColor=fcColor;
+  document.getElementById('fc-front').style.borderColor=fcColor+'22';
+  document.getElementById('fc-back').style.borderColor=fcColor+'33';
+  document.getElementById('fc-front-label').style.color=fcColor;
+  document.getElementById('fc-back-label').style.color=fcColor;
+  document.getElementById('got-btn').style.borderColor=fcColor+'55';
+  document.getElementById('got-btn').style.color=fcColor;
+  document.getElementById('flip-inner').classList.remove('flipped');
+}
+
+function flipCard(){document.getElementById('flip-inner').classList.toggle('flipped');}
+function moveCard(d){fcIdx=(fcIdx+d+fcCards.length)%fcCards.length;renderFC();}
+function markKnown(){fcKnown.add(fcIdx);moveCard(1);}
+
+// ══════════════════════════════════════════════════════════
+// ═════════════════  QUIZ  ═════════════════════════════════
+// ══════════════════════════════════════════════════════════
+function startQZ(uid, mode){
+  let raw;
+  if(uid==='all'){
+    if(mode==='hard'){
+      raw = shuffle([...HARD_QS]).map(q=>({...q,unit:'UNIT '+q.u,color:UNITS.find(u=>u.id==='u'+q.u)?.color||'#C8A96E',opts:q.o,correct:q.o[q.a]}));
+    } else {
+      raw = shuffle(getAllQs());
+    }
+  } else {
+    const unit = UNITS.find(u=>u.id===uid);
+    raw = shuffle(unit.questions.map(q=>({...q,unit:unit.label,color:unit.color})));
+  }
+  qzQs = raw.map(q=>({...q,sh:shuffle(q.opts||q.o)}));
+  qzIdx=0; qzScore=0; qzWrong=[];
+  renderQZ();
+  showScreen('quiz');
+}
+
+function renderQZ(){
+  const q = qzQs[qzIdx];
+  qzColor = q.color||'#C8A96E';
+  document.getElementById('qz-label').textContent=(q.unit||'ALL')+' · QUIZ';
+  document.getElementById('qz-label').style.color=qzColor;
+  document.getElementById('qz-count').textContent='Q '+(qzIdx+1)+' OF '+qzQs.length;
+  document.getElementById('qz-score-top').textContent='SCORE '+qzScore;
+  document.getElementById('qz-pbar').style.width=((qzIdx/qzQs.length)*100)+'%';
+  document.getElementById('qz-pbar').style.background=qzColor;
+  document.getElementById('qz-q-box').style.borderTopColor=qzColor;
+  document.getElementById('qz-q-box').style.borderColor=qzColor+'22';
+  document.getElementById('qz-q').textContent=q.q;
+  document.getElementById('next-wrap').style.display='none';
+
+  const diffMap={e:'Easy',m:'Medium',h:'Hard'};
+  const diffClass={e:'diff-e',m:'diff-m',h:'diff-h'};
+  const d = q.diff||'m';
+  document.getElementById('qz-diff').innerHTML=`<span class="badge mono ${diffClass[d]}">${diffMap[d]||'Medium'}</span>`;
+
+  const btn = document.getElementById('qz-next-btn');
+  btn.style.borderColor=qzColor+'55'; btn.style.color=qzColor;
+
+  const opts = document.getElementById('qz-opts');
+  opts.innerHTML='';
+  q.sh.forEach((opt,i)=>{
+    const b = document.createElement('button');
+    b.className='opt-btn';
+    b.innerHTML=`<span style="color:#2A2835;margin-right:10px;font-size:10px;">${String.fromCharCode(65+i)}.</span>${opt}`;
+    b.onclick=()=>pickAnswer(opt);
+    opts.appendChild(b);
+  });
+}
+
+function pickAnswer(opt){
+  const q=qzQs[qzIdx];
+  const correct = opt===q.correct;
+  if(correct) qzScore++;
+  else qzWrong.push({...q,chosen:opt});
+  document.getElementById('qz-score-top').textContent='SCORE '+qzScore;
+
+  document.querySelectorAll('.opt-btn').forEach(b=>{
+    const rawOpt=b.innerHTML.replace(/<span[^>]*>[^<]*<\/span>/,'').trim();
+    if(rawOpt===q.correct){b.classList.add('correct');}
+    else if(rawOpt===opt){b.classList.add('wrong');}
+    else{b.classList.add('dimmed');}
+    b.disabled=true;
+  });
+
+  // Show explanation if available
+  const exp = q.exp;
+  if(exp){
+    let exBox = document.getElementById('qz-exp-box');
+    if(!exBox){exBox=document.createElement('div');exBox.id='qz-exp-box';exBox.className='expl-box';document.getElementById('qz-opts').after(exBox);}
+    exBox.innerHTML='💡 '+exp;
+    exBox.classList.add('show');
+  }
+
+  document.getElementById('next-wrap').style.display='block';
+}
+
+function nextQ(){
+  const exBox=document.getElementById('qz-exp-box');
+  if(exBox){exBox.classList.remove('show');}
+  if(qzIdx+1>=qzQs.length){showResults();return;}
+  qzIdx++;
+  renderQZ();
+}
+
+function showResults(){
+  const pct=Math.round((qzScore/qzQs.length)*100);
+  const color=pct>=70?'#5ECFBE':'#E07585';
+  document.getElementById('res-pct').textContent=pct+'%';
+  document.getElementById('res-pct').style.color=color;
+  document.getElementById('res-sub').textContent=qzScore+' / '+qzQs.length+' CORRECT';
+  const wrong=document.getElementById('res-wrong');
+  wrong.innerHTML='';
+  if(qzWrong.length>0){
+    const h=document.createElement('div');
+    h.className='mono';
+    h.style.cssText='font-size:9px;letter-spacing:4px;color:#444;margin-bottom:16px;';
+    h.textContent='REVIEW MISSED';
+    wrong.appendChild(h);
+    qzWrong.forEach(w=>{
+      const d=document.createElement('div');
+      d.className='wrong-item';
+      d.innerHTML=`<div style="font-size:13px;color:#C8C4BC;margin-bottom:12px;line-height:1.6;">${w.q}</div>
+        <div style="font-size:12px;color:#E07585;margin-bottom:5px;">✗ ${w.chosen}</div>
+        <div style="font-size:12px;color:#5ECFBE;margin-bottom:${w.exp?'10px':'0'};">✓ ${w.correct}</div>
+        ${w.exp?`<div style="font-size:12px;color:#6B6B8A;line-height:1.6;padding:8px 12px;background:#0D1522;border-radius:8px;">💡 ${w.exp}</div>`:''}`;
+      wrong.appendChild(d);
+    });
+  }
+  showScreen('results');
+}
+
+// ══════════════════════════════════════════════════════════
+// ═════════════════  CONCEPTS  ═════════════════════════════
+// ══════════════════════════════════════════════════════════
+function renderConcepts(uid){
+  const tabs = document.getElementById('concept-tabs');
+  const body = document.getElementById('concept-body');
+  // build tabs if empty
+  if(!tabs.children.length){
+    const allBtn = document.createElement('button');
+    allBtn.className='sec-tab active';allBtn.textContent='All';
+    allBtn.onclick=()=>{renderConceptBody('all');setActiveTab(tabs,allBtn);};
+    tabs.appendChild(allBtn);
+    UNITS.forEach(u=>{
+      const b=document.createElement('button');
+      b.className='sec-tab';b.textContent=u.label;
+      b.onclick=()=>{renderConceptBody(u.id);setActiveTab(tabs,b);};
+      tabs.appendChild(b);
+    });
+  }
+  renderConceptBody(uid||'all');
+}
+
+function setActiveTab(container,btn){
+  container.querySelectorAll('.sec-tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+function renderConceptBody(uid){
+  const body = document.getElementById('concept-body');
+  body.innerHTML='';
+  const units = uid==='all'?UNITS:UNITS.filter(u=>u.id===uid);
+  units.forEach(u=>{
+    const wrap=document.createElement('div');
+    wrap.style.marginBottom='32px';
+    const hd=document.createElement('div');
+    hd.className='mono';
+    hd.style.cssText=`font-size:10px;letter-spacing:3px;color:${u.color};margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid #1E1C28;`;
+    hd.textContent=u.label+' — '+u.title.toUpperCase();
+    wrap.appendChild(hd);
+    const table=document.createElement('table');
+    table.className='c-table';
+    table.innerHTML='<thead><tr><th>Term</th><th>Definition</th></tr></thead>';
+    const tb=document.createElement('tbody');
+    u.chapters.forEach(ch=>{
+      // chapter row
+      const cr=document.createElement('tr');
+      cr.innerHTML=`<td colspan="2" class="mono" style="font-size:9px;letter-spacing:3px;color:#3A3850;padding:16px 14px 6px;background:var(--panel2);">${ch.name}</td>`;
+      tb.appendChild(cr);
+      ch.cards.forEach(c=>{
+        const r=document.createElement('tr');
+        r.innerHTML=`<td class="term-cell">${c.term}</td><td style="color:#9896B4;">${c.def}</td>`;
+        tb.appendChild(r);
+      });
+    });
+    table.appendChild(tb);
+    wrap.appendChild(table);
+    body.appendChild(wrap);
+  });
+}
+
+// ══════════════════════════════════════════════════════════
+// ═════════════════  CRITICAL THINKING  ════════════════════
+// ══════════════════════════════════════════════════════════
+function renderCT(filter){
+  const body = document.getElementById('ct-body');
+  body.innerHTML='';
+  const qs = filter==='all'?CT_QS:CT_QS.filter(q=>q.u===filter);
+  qs.forEach((q,i)=>{
+    const uColor = UNITS.find(u=>u.id==='u'+q.u)?.color||'#C8A96E';
+    const card=document.createElement('div');
+    card.className='ct-card';
+    card.style.borderLeft=`3px solid ${uColor}`;
+    card.innerHTML=`
+      <div class="mono" style="font-size:9px;letter-spacing:3px;color:${uColor};margin-bottom:12px;">UNIT ${q.u} · CRITICAL THINKING</div>
+      <div class="ct-q">${q.q}</div>
+      <button class="ct-toggle hov mono" onclick="toggleCTHint(this)">SHOW HINT</button>
+      <div class="ct-hint mono" style="font-size:12px;">${q.hint}</div>`;
+    body.appendChild(card);
+  });
+}
+
+function toggleCTHint(btn){
+  const hint=btn.nextElementSibling;
+  const open=hint.classList.toggle('open');
+  btn.textContent=open?'HIDE HINT':'SHOW HINT';
+}
+
+function filterCT(u,btn){
+  document.querySelectorAll('#ct-tabs .sec-tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  renderCT(u);
+}
+
+// ══════════════════════════════════════════════════════════
+// ═════════════════  STUDY GUIDE  ══════════════════════════
+// ══════════════════════════════════════════════════════════
+function renderSG(){
+  const body=document.getElementById('sg-body');
+  body.innerHTML='';
+  STUDY_GUIDE.forEach((u,ui)=>{
+    const div=document.createElement('div');
+    div.className='sg-unit';
+    div.style.borderLeft=`3px solid ${u.color}`;
+    div.innerHTML=`
+      <div class="sg-head" onclick="toggleSG(this)">
+        <div>
+          <div class="mono" style="font-size:9px;letter-spacing:3px;color:${u.color};margin-bottom:4px;">${u.unit}</div>
+          <div class="serif" style="font-size:17px;font-weight:700;color:#F0EDE6;">${u.title}</div>
+        </div>
+        <div class="mono" style="font-size:16px;color:#333;">▼</div>
+      </div>
+      <div class="sg-body" id="sg-${ui}"></div>`;
+    const bodyEl=div.querySelector('.sg-body');
+    u.chapters.forEach(ch=>{
+      const c=document.createElement('div');c.className='sg-chapter';
+      c.innerHTML=`<div class="sg-chapter-title mono">${ch.title}</div>`;
+      ch.points.forEach(pt=>{
+        const p=document.createElement('div');p.className='sg-point';
+        p.innerHTML=`<span style="color:#3A3850;flex-shrink:0;">·</span><span>${pt}</span>`;
+        c.appendChild(p);
+      });
+      bodyEl.appendChild(c);
+    });
+    body.appendChild(div);
+  });
+}
+
+function toggleSG(head){
+  const body=head.nextElementSibling;
+  const icon=head.querySelector('.mono:last-child');
+  const open=body.classList.toggle('open');
+  icon.textContent=open?'▲':'▼';
+}
+
+// ══════════════════════════════════════════════════════════
+// ═════════════════  INIT  ═════════════════════════════════
+// ══════════════════════════════════════════════════════════
+renderHome();
+renderConcepts('all');
+renderCT('all');
+renderSG();
+
+// Nav pill click routing
+document.querySelectorAll('.nav-pill').forEach(pill=>{
+  pill.addEventListener('click',()=>{
+    const text=pill.textContent.trim().toLowerCase();
+    if(text==='home') showScreen('home');
+    else if(text==='concepts'){showScreen('concepts');}
+    else if(text==='flashcards'){startFC('all');}
+    else if(text==='quiz'){startQZ('all','standard');}
+    else if(text==='critical'){showScreen('critical');}
+    else if(text==='study guide'){showScreen('study');}
+  });
+});
+</script>
+</body>
+</html>
